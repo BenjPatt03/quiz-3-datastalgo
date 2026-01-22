@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g fill="#e2e8f0" font-family="Inter,Segoe UI,system-ui,-apple-system,sans-serif">
+    <text x="80" y="280" font-size="56" font-weight="700">HVAC Service</text>
+    <text x="80" y="350" font-size="28" opacity="0.9">Image unavailable</text>
+  </g>
+  <g opacity="0.18" fill="#60a5fa">
+    <circle cx="980" cy="170" r="110"/>
+    <circle cx="1060" cy="420" r="160"/>
+  </g>
+</svg>
